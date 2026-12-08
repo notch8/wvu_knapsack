@@ -91,8 +91,9 @@ extraEnvVars: &envVars
     value: "8080"
   - name: FCREPO_REST_PATH
     value: rest
+  # Store the service account key base64-encoded (Hyrax decodes it): raw JSON breaks this YAML and config/analytics.yml.
   - name: GOOGLE_ACCOUNT_JSON
-    value: $GOOGLE_ACCOUNT_JSON
+    value: '$GOOGLE_ACCOUNT_JSON'
   - name: GOOGLE_ANALYTICS_ID
     value: $GOOGLE_ANALYTICS_ID
   - name: GOOGLE_OAUTH_APP_NAME
